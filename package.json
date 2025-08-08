@@ -5,7 +5,9 @@
   "type": "module",
   "main": "server.mjs",
   "scripts": {
-    "start": "node server.mjs",
+    "start": "node init && node server.mjs",
+    "lab:start": "node lab/api/server.mjs",
+    "lab:open": "node lab/api/server.mjs & xdg-open http://localhost:${LAB_PORT:-4000} || true",
     "test": "playwright test",
     "test:ui": "playwright test --ui"
   },
@@ -15,5 +17,10 @@
   "devDependencies": {
     "@playwright/test": "^1.54.2",
     "@types/node": "^24.2.0"
+  },
+  "dependencies": {
+    "dotenv": "^8.2.0",
+    "node-fetch": "^3.3.2",
+    "playwright": "^1.54.2"
   }
 }
