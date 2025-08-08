@@ -3,3 +3,4 @@ playwright-report/
 playwright/.cache/
 .venv/
 .DS_Store
+config.bat
